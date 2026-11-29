@@ -1,0 +1,3 @@
+#  Objetivo 2: Anatomía del DOM XSS
+
+El DOM XSS suele pasar inadvertido para muchos WAF e IPS porque el fragmento de una URL, o sea todo lo que va después de #, es manejado por el navegador y no se envía al servidor en la petición HTTP. Como los WAF e IPS inspeccionan el tráfico que viaja hacia el servidor, el payload ubicado en el hash no queda visible en la solicitud ni necesariamente en la respuesta HTML devuelta por el servidor. Cuando un código JavaScript inseguro lee location.hash u otra fuente del lado del cliente y lo inserta directamente en un sink peligroso del DOM (como innerHTML o document.write) sin validar ni escapar, la ejecución del código ocurre completamente en el navegador de la víctima sin que la defensa perimetral haya visto el payload en tránsito.
