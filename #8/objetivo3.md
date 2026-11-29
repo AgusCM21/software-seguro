@@ -1,0 +1,3 @@
+# Objetivo 3: La Única Mitigación Definitiva (Declaraciones Preparadas)
+
+Una consulta parametrizada separa el código SQL de los datos ingresados por el usuario a nivel de arquitectura, primero envía y compila la estructura de la consulta con marcadores de posición y luego envía los valores de los parámetros por separado. De esta forma, el motor de base de datos trata la entrada del usuario estrictamente como un valor literal de datos y nunca como parte de la sintaxis o comandos SQL, neutralizando los intentos de inyección sin importar qué caracteres especiales o palabras clave incluya el usuario en los parámetros.
