@@ -1,0 +1,3 @@
+#  Objetivo 2: Automatización vs Explotación Manual (sqlmap)
+
+* Aunque sqlmap es muy potente, falla en escenarios reales donde la consulta no sigue un patrón estándar o existen filtros y dependencias de flujo. Por ejemplo, en cláusulas como ORDER BY o LIMIT, donde no basta un AND o UNION clásico, un pentester en Burp Suite puede usar expresiones condicionales como CASE WHEN ... para inferir datos según el orden de los resultados o el tiempo. Asimismo, ante filtros o WAFs estrictos, los payloads automáticos suelen ser detectados o bloqueados, mientras que una explotación manual permite identificar qué palabra dispara el bloqueo y armar variantes artesanales probando paso a paso en Repeater.
